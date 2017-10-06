@@ -1,4 +1,4 @@
-**# Welcome to Wiki of Java Database Connection (JDBC)**
+# **Welcome to Wiki of Java Database Connection (JDBC)**
 
 ## Content
 1. Structure
